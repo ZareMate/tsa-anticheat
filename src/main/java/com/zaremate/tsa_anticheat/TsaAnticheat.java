@@ -49,6 +49,12 @@ public final class TsaAnticheat {
                 HashResponsePayload::handle
         );
 
+        registrar.playToServer(
+                ClickReportPayload.TYPE,
+                ClickReportPayload.STREAM_CODEC,
+                ClickReportPayload::handle
+        );
+
         registrar.playToClient(
                 PacketIntegrityChallengePayload.TYPE,
                 PacketIntegrityChallengePayload.STREAM_CODEC,
